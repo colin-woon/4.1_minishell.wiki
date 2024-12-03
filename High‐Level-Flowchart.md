@@ -2,7 +2,8 @@
 
 ## Description of Each Step in the Flowchart:
 
-### 1. **Lexer (Lexical Analysis)**
+
+### 1. **[Lexer](https://www.youtube.com/watch?v=BI3K-ME3L74) (Lexical Analysis)**
 
 - **Role**: The lexer is responsible for converting the raw input command (a string) into **tokens**. These tokens are smaller meaningful units, such as keywords (`echo`, `cd`), arguments (`file.txt`), operators (`|`, `&&`), and special characters (`$`, `>`).
 - **Context in Minishell**: The lexer breaks down the user's input into manageable tokens so that the next step, the parser, can analyze and process them.
