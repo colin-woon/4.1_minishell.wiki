@@ -26,3 +26,7 @@ Welcome to the 4.1_minishell wiki!
 ### **Conclusion**:
 
 For your **minishell** project, a **recursive descent parser** based on **LL parsing principles** will likely be the most straightforward and efficient approach. It will handle the basic shell command syntax, pipes, redirection, and arguments with ease. You can add **precedence climbing** for handling operator precedence if necessary, but an **LR** or **PEG parser** would be overkill for the relatively simple needs of a minishell.
+
+### **Requirements to do parsing**:
+- Tokenization/Lexical Analysis
+- Abstract Syntax Tree (AST)
