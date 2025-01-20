@@ -30,3 +30,6 @@ For your **minishell** project, a **recursive descent parser** based on **LL par
 ### **Requirements to do parsing**:
 - Tokenization/Lexical Analysis
 - Abstract Syntax Tree (AST)
+
+# UPDATE: 
+- for the mandatory part, an AST is not compulsory, you can do a pseudo-AST with a custom linked list data structure (t_cmd)
